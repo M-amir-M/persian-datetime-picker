@@ -1,6 +1,6 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shamsi_date/shamsi_date.dart';
 
 import '../material/date.dart';
@@ -179,11 +179,9 @@ class _DariMaterialLocalizationsDelegate
       locale.languageCode == 'fa' && locale.countryCode == 'AF';
 
   @override
-  Future<MaterialLocalizations> load(Locale locale) async {
-    return SynchronousFuture<MaterialLocalizations>(
-      const DariMaterialLocalizations(),
-    );
-  }
+  Future<MaterialLocalizations> load(Locale locale) => SynchronousFuture<MaterialLocalizations>(
+    const DariMaterialLocalizations(),
+  );
 
   @override
   bool shouldReload(_DariMaterialLocalizationsDelegate old) => false;
@@ -265,11 +263,9 @@ class _DariCupertinoLocalizationsDelegate
       locale.languageCode == 'fa' && locale.countryCode == 'AF';
 
   @override
-  Future<CupertinoLocalizations> load(Locale locale) async {
-    return SynchronousFuture<CupertinoLocalizations>(
-      const DariCupertinoLocalizations(),
-    );
-  }
+  Future<CupertinoLocalizations> load(Locale locale) => SynchronousFuture<CupertinoLocalizations>(
+    const DariCupertinoLocalizations(),
+  );
 
   @override
   bool shouldReload(_DariCupertinoLocalizationsDelegate old) => false;

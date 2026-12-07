@@ -1,6 +1,6 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shamsi_date/shamsi_date.dart';
 
 import '../material/date.dart';
@@ -179,11 +179,9 @@ class _SoraniMaterialLocalizationsDelegate
   bool isSupported(Locale locale) => locale.languageCode == 'ku';
 
   @override
-  Future<MaterialLocalizations> load(Locale locale) async {
-    return SynchronousFuture<MaterialLocalizations>(
-      const SoraniMaterialLocalizations(),
-    );
-  }
+  Future<MaterialLocalizations> load(Locale locale) => SynchronousFuture<MaterialLocalizations>(
+    const SoraniMaterialLocalizations(),
+  );
 
   @override
   bool shouldReload(_SoraniMaterialLocalizationsDelegate old) => false;
@@ -300,11 +298,9 @@ class _SoraniCupertinoLocalizationsDelegate
   bool isSupported(Locale locale) => locale.languageCode == 'ku';
 
   @override
-  Future<CupertinoLocalizations> load(Locale locale) async {
-    return SynchronousFuture<CupertinoLocalizations>(
-      const SoraniCupertinoLocalizations(),
-    );
-  }
+  Future<CupertinoLocalizations> load(Locale locale) => SynchronousFuture<CupertinoLocalizations>(
+    const SoraniCupertinoLocalizations(),
+  );
 
   @override
   bool shouldReload(_SoraniCupertinoLocalizationsDelegate old) => false;
