@@ -1,6 +1,6 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shamsi_date/shamsi_date.dart';
 
 import '../material/date.dart';
@@ -179,11 +179,9 @@ class _PashtoMaterialLocalizationsDelegate
   bool isSupported(Locale locale) => locale.languageCode == 'ps';
 
   @override
-  Future<MaterialLocalizations> load(Locale locale) async {
-    return SynchronousFuture<MaterialLocalizations>(
-      const PashtoMaterialLocalizations(),
-    );
-  }
+  Future<MaterialLocalizations> load(Locale locale) => SynchronousFuture<MaterialLocalizations>(
+    const PashtoMaterialLocalizations(),
+  );
 
   @override
   bool shouldReload(_PashtoMaterialLocalizationsDelegate old) => false;
@@ -263,11 +261,9 @@ class _PashtoCupertinoLocalizationsDelegate
   bool isSupported(Locale locale) => locale.languageCode == 'ps';
 
   @override
-  Future<CupertinoLocalizations> load(Locale locale) async {
-    return SynchronousFuture<CupertinoLocalizations>(
-      const PashtoCupertinoLocalizations(),
-    );
-  }
+  Future<CupertinoLocalizations> load(Locale locale) => SynchronousFuture<CupertinoLocalizations>(
+    const PashtoCupertinoLocalizations(),
+  );
 
   @override
   bool shouldReload(_PashtoCupertinoLocalizationsDelegate old) => false;

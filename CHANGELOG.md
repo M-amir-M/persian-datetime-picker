@@ -1,3 +1,6 @@
+## Unreleased
+* [BREAKING] Migrate from `package:flutter/material.dart` / `package:flutter/cupertino.dart` to `package:material_ui` / `package:cupertino_ui`. Requires Flutter 3.47+ / Dart 3.13+, so this should ship in the next major release.
+
 ## 3.2.0
 * [FEATURE] Add holiday configuration support to Persian date picker
 ## 3.1.1

@@ -7,7 +7,7 @@ library;
 import 'dart:math' as math;
 
 import 'package:flutter/scheduler.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:shamsi_date/shamsi_date.dart';
 
 import '../material/date.dart';

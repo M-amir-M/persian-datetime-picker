@@ -6,7 +6,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shamsi_date/shamsi_date.dart';
 
 import 'calendar_date_picker.dart';
@@ -164,9 +164,9 @@ Future<Jalali?> showPersianDatePicker({
   TextInputType? keyboardType,
   Offset? anchorPoint,
   PersianHolidayConfig? holidayConfig,
-  final ValueChanged<PersianDatePickerEntryMode>? onDatePickerModeChange,
-  final Icon? switchToInputEntryModeIcon,
-  final Icon? switchToCalendarEntryModeIcon,
+  ValueChanged<PersianDatePickerEntryMode>? onDatePickerModeChange,
+  Icon? switchToInputEntryModeIcon,
+  Icon? switchToCalendarEntryModeIcon,
 }) async {
   initialDate = initialDate == null
       ? null
@@ -1129,8 +1129,8 @@ Future<JalaliRange?> showPersianDateRangePicker({
   TransitionBuilder? builder,
   Offset? anchorPoint,
   TextInputType keyboardType = TextInputType.datetime,
-  final Icon? switchToInputEntryModeIcon,
-  final Icon? switchToCalendarEntryModeIcon,
+  Icon? switchToInputEntryModeIcon,
+  Icon? switchToCalendarEntryModeIcon,
   required Jalali initialDate,
 }) async {
   assert(
